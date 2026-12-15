@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the product reference UI and transient demonstration checkout in the index route; it is a single-product experience.
+- Treat the reference checkout as a clearly disclosed demonstration until real payments are separately configured; never collect card credentials, emit Pix codes, or claim an order was placed.
+- Use semantic shop color tokens in src/styles.css to preserve the reference palette consistently.
+- Store source product imagery as Lovable Assets pointers; the screen recording is reference-only and must not be embedded.
+- Keep checkout totals in src/lib/checkout.ts with integer-cent arithmetic so reference currency values remain stable.
+- The only checkout payment method is Pix; the temporary QR encodes plain demonstration text, never a payable payload.
