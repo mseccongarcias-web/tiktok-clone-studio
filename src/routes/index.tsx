@@ -17,7 +17,7 @@ function ProductPage() {
   return (
     <iframe
       title="Hidrabene — página de produto"
-      src="/hidrabene-reference/index.html".replace('', '')
+      src="/hidrabene-reference/index.html"
       style={{
         display: 'block',
         width: '100%',
